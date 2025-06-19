@@ -1,5 +1,3 @@
-# How to Make a Theme
-
 If you have not yet read the _Features_ section of the README, go back and read it. It tells you where to find the `themes` directory.
 
 ## Step 1 - Familiar?
